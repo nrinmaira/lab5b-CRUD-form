@@ -1,0 +1,240 @@
+/* ===== Shared style for Lab 5a & Lab 5b ===== */
+
+* { box-sizing: border-box; }
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;               /* one size for all normal text */
+    line-height: 1.5;
+    color: #2b2b3c;
+    margin: 0;
+    padding: 50px 20px;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0e7ff 0%, #f5f3ff 50%, #fce7f3 100%);
+}
+
+/* Inputs, buttons, links and tables use the same font size */
+input, select, button, table, a, p, label, td, th {
+    font-family: inherit;
+    font-size: 16px;
+}
+
+/* ===== Card ===== */
+.box {
+    background: #fff;
+    width: 420px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 32px 36px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(79, 70, 229, 0.15);
+}
+
+.wide { width: 760px; }
+
+h2 {
+    margin: 0 0 18px;
+    font-size: 26px;
+    color: #4338ca;
+    text-align: center;
+}
+
+p { margin: 10px 0; }
+
+/* ===== Forms ===== */
+label {
+    display: block;
+    margin-top: 14px;
+    font-weight: 600;
+    color: #4b4b63;
+}
+
+input[type=text], input[type=password], select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+    border: 1.5px solid #d4d4e3;
+    border-radius: 8px;
+    background: #fafaff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type=text]:focus, input[type=password]:focus, select:focus {
+    outline: none;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+input[type=submit], button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #fff;
+    cursor: pointer;
+    background: linear-gradient(90deg, #6366f1, #8b5cf6);
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+input[type=submit]:hover, button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(99, 102, 241, 0.35);
+}
+
+/* ===== Links ===== */
+a {
+    color: #6366f1;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+a:hover { text-decoration: underline; }
+
+/* "Register here" / "Login here" line under the forms */
+.switch {
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1px dashed #d4d4e3;
+    text-align: center;
+    color: #6b6b80;
+}
+
+.switch a {
+    display: inline-block;
+    padding: 4px 14px;
+    margin-right: 4px;
+    border-radius: 20px;
+    background: #eef2ff;
+    color: #4338ca;
+    transition: background 0.2s, color 0.2s;
+}
+
+.switch a:hover {
+    background: #6366f1;
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Cancel link on the update page */
+.cancel {
+    display: block;
+    margin-top: 12px;
+    text-align: center;
+    color: #6b6b80;
+}
+
+/* ===== Tables ===== */
+table {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+th, td {
+    padding: 12px 14px;
+    text-align: center;
+    vertical-align: middle;
+    border-bottom: 1px solid #ececf5;
+}
+
+tr:first-child {
+    background: linear-gradient(90deg, #6366f1, #8b5cf6);
+}
+
+th {
+    background: transparent;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) td { background: #f8f7ff; }
+tr:hover td { background: #eef2ff; }
+tr:last-child td { border-bottom: none; }
+
+/* ===== Action buttons ===== */
+.btn {
+    display: inline-block;
+    padding: 5px 14px;
+    margin: 2px;
+    border-radius: 20px;
+    color: #fff;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.btn:hover {
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.btn-update { background: #10b981; }
+.btn-delete { background: #ef4444; }
+
+/* ===== Messages ===== */
+.msg {
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    text-align: center;
+}
+.error { background: #fee2e2; color: #b91c1c; }
+.ok    { background: #dcfce7; color: #15803d; }
+
+/* ===== Top bar on user list ===== */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.topbar h2 { margin: 0; }
+
+.logout {
+    padding: 5px 14px;
+    border-radius: 20px;
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.logout:hover { background: #ef4444; color: #fff; text-decoration: none; }
+
+/* ===== Back to Lab 5 home link ===== */
+.home {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 18px;
+    padding: 6px 16px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.8);
+    color: #4338ca;
+    box-shadow: 0 2px 8px rgba(99, 102, 241, 0.15);
+}
+.home:hover { background: #6366f1; color: #fff; text-decoration: none; }
+
+/* ===== Sideways table (labels on the left), e.g. Lab 5a Q1 ===== */
+.details tr:first-child { background: none; }
+
+.details th {
+    width: 32%;
+    text-align: left;
+    background: #eef2ff;
+    color: #4338ca;
+    border-right: 3px solid #8b5cf6;
+}
+
+.details td {
+    text-align: left;
+    background: #fff;
+}
+
+.details tr:nth-child(even) td { background: #fff; }
+.details tr:hover th { background: #e0e7ff; }
+.details tr:hover td { background: #f8f7ff; }
